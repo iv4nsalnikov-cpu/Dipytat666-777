@@ -1,0 +1,92 @@
+build-image version: 0ff1f19a493fffc84b503391d4575235a5671213 (noble-new-builds)
+buildbot version: 5b9bf8f50283e2510f7cd3cac108879f6a57bb08
+Building with cache
+Starting to prepare the repo for build
+Preparing Git Reference refs/heads/main
+Custom publish path detected. Proceeding with the specified path: 'public'
+Installing dependencies
+mise by @jdx – installing 1 tool
+mise ⇢ python@3.14.3  11ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 15ms
+mise ~/.config/mise/config.toml tools: python@3.14.3
+mise by @jdx – installing 1 tool
+mise ⇢ ruby@3.4.13  4ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 5ms
+mise ~/.config/mise/config.toml tools: ruby@3.4.13
+mise by @jdx – installing 1 tool
+mise ⇢ go@1.26.2  3ms · already installed
+mise ████████████████ 1/1 · installed 0 tools · 1 already installed in 4ms
+mise ~/.config/mise/config.toml tools: go@1.26.2
+Attempting Node.js version '24' from .nvmrc
+v24.24.0 is already installed.
+Now using node v24.24.0 (npm v11.21.3)
+Enabling Node.js Corepack
+No npm workspaces detected
+Installing npm packages using npm version 11.21.3
+up to date in 489ms
+npm packages installed
+Successfully installed dependencies
+Detected 0 framework(s)
+Starting build script
+Section completed: initializing
+​
+Netlify Build                                                 
+────────────────────────────────────────────────────────────────
+​
+❯ Version
+  @netlify/build 37.11.3
+​
+❯ Flags
+  accountId: 6b2bfd10d48e5280abc08a4b
+  baseRelDir: true
+  buildId: 6b2c05ffa437dfd671d6418e
+  deployId: 6b2c05ffa437dfd671d64190
+  serverDistDir: /tmp/server-6b2c05ffa437dfd671d64190
+​
+❯ Current directory
+  /opt/build/repo
+​
+❯ Config file
+  /opt/build/repo/netlify.toml
+​
+❯ Context
+  production
+​
+Server bundling                                               
+────────────────────────────────────────────────────────────────
+​
+Netlify Server detected at netlify/server/index.mjs
+​
+(Server bundling completed in 293ms)
+​
+Deploy site                                                   
+────────────────────────────────────────────────────────────────
+​
+Starting to deploy site from 'public'
+Calculating files to upload
+Starting post processing
+Skipping form detection
+Post processing - header rules
+Post processing - redirect rules
+Post processing done
+Section completed: postprocessing
+Starting Netlify Server
+0 new file(s) to upload
+0 new function(s) to upload
+New server to upload
+Section completed: deploying
+Site deploy was successfully initiated
+​
+(Deploy site completed in 512ms)
+​
+Netlify Build Complete                                        
+────────────────────────────────────────────────────────────────
+​
+(Netlify Build completed in 933ms)
+Caching artifacts
+Section completed: building
+Uploading cache of size 224.0KB
+Netlify Server ready
+Section completed: cleanup
+Finished processing build request in 8.709s
+Site is live ✨
